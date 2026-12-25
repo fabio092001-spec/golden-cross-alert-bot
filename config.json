@@ -1,0 +1,22 @@
+{
+  "universe": "all_us_listed",
+  "max_tickers": 0,
+  "batch_size": 80,
+  "pause_seconds": 2,
+  "history_period": "18mo",
+  "interval": "1d",
+  "distance_thresholds": [
+    5,
+    3,
+    1
+  ],
+  "rsi_period": 14,
+  "volume_period": 20,
+  "min_price": 1.0,
+  "min_avg_volume": 100000,
+  "exclude_etfs": true,
+  "include_otc": false,
+  "sma200_near_pct": 1.0,
+  "sma200_touch_tolerance_pct": 0.3,
+  "sma200_rearm_pct": 1.5
+}
